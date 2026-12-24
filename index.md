@@ -20,6 +20,8 @@ I received my PhD in mathematics from Brown University (Providence, RI, USA) and
 
 ### News
 
+October 2026: The paper H.Q. Minh and F. Nielsen. [Geometric Interpolation and Geometric Jensen-Shannon Divergence Between Gaussian Measures On Hilbert Space](https://ieeexplore.ieee.org/abstract/document/11755089) has been accepted and published with the **IEEE Transactions on Information Theory**
+
 September - December 2026: I spent 3 months at the University of Chicago as Visiting Scholar - Research Member at the [Institute for Mathematical and Statistical Innovation (IMSI)](https://www.imsi.institute/) for the program [Connectomics: Non-Euclidean Data Analysis for Brain Structure and Function](https://www.imsi.institute/activities/connectomics-non-euclidean-data-analysis-for-brain-structure-and-function/)
 
 July 2026: I gave two talks at the [RIKEN Center for Interdisciplinary Theoretical and Mathematical Sciences](https://ithems.riken.jp/en/events/an-optimal-transport-and-information-geometric-framework-for-infinite-dimensional-gaussian-measures-and-gaussian-processes-i), Wako, Saitama, Japan
